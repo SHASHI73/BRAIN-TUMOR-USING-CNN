@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.keras
+*.h5
+.env
+.vscode/
+.ipynb_checkpoints/
+
+Training/
+Testing/
+Test image/
+brain_tumor_model.keras
